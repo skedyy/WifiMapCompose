@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">WifiMap</string>
+    <string name="title_activity_geo_json_downloads">GeoJsonDownloads</string>
+</resources>
